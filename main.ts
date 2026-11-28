@@ -145,6 +145,7 @@ function Start_level () {
 }
 let B_press_rotate = 0
 let Nemesis: Sprite = null
+music.play(pianoRoll.createSong(assets.song`boot up`), music.PlaybackMode.LoopingInBackground)
 tiles.setCurrentTilemap(tilemap`Level1`)
 scene.setBackgroundImage(assets.image`BackgroundNight`)
 Nemesis = sprites.create(assets.image`Zaarh`, SpriteKind.Player)

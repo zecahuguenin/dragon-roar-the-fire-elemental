@@ -1,0 +1,56 @@
+{
+    "name": "Dragon Roar - The Fire Elemental",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "animation": "*",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0",
+        "arcade-piano-roll": "github:microsoft/arcade-piano-roll#v0.0.1",
+        "arcade-story": "github:microsoft/arcade-storytelling#v1.0.3",
+        "pxt-button-combos": "github:jwunderl/pxt-button-combos#v0.0.24",
+        "settings-blocks": "github:microsoft/pxt-settings-blocks#v1.0.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable4.1",
+        "tag": "v4.1.32",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/d33d588c5969b2d378dfbd071a603c3f067e2b13",
+        "target": "4.1.32",
+        "pxt": "13.1.29",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#DEDEDE",
+        "#FDCC77",
+        "#BD6E00",
+        "#EA0606",
+        "#FFCC14",
+        "#2ED600",
+        "#008009",
+        "#3DE8FF",
+        "#0082E6",
+        "#280085",
+        "#FF5CE7",
+        "#9E00B3",
+        "#212121",
+        "#A6A6A6",
+        "#F5F5F5"
+    ]
+}
